@@ -13,7 +13,7 @@ int main()
     }
     printf("End of for loop.\n");
 
-    while (a <= 33){
+    while (A <= 33){
         printf("Я не восстаю против своего Бога, я просто отвергаю его мир.\n");
         a++;
     }
@@ -23,7 +23,7 @@ int main()
     do{
         printf("%d. カルマ・パシェンス・リベレーション\n", count);
         a++;
-        count++;
+        count++; // Increases the counts of both the variables.
     }while(a <= 66);
    printf("End of do-while loop.");
    return 0;
