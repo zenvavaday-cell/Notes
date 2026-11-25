@@ -16,3 +16,13 @@ def factorial(n):
 
 factorial_no = float(input("Enter a number to find the factorial of: "))
 print(f"The factorial of the number {factorial_no} is", factorial(factorial_no))
+
+def countdown(n):
+    # Base Case: Stops recursion from going in a loop forever
+    if n <= 0:
+        print("Launch initiated")
+        return
+    else:
+        print(n)
+        countdown(n-1)
+countdown(10) # Hardcoded
