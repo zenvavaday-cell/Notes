@@ -2,6 +2,7 @@
 
 // Iterative Function for saying sorry (just in case yk)
 int sorry(int x);
+int factorial(int n); //NOTE: Change this to float or double in the future.
 int main(void){
     int sorry_counter;
     printf("How many times do you have to say sorry: ");
@@ -16,10 +17,22 @@ int main(void){
         printf("Aight man pack it up.\n");
     }
     sorry(sorry_counter); // Test 1:
+
+    int n;
+    printf("Enter a number to find the factorial of: ");
+    scanf("%d", &n);
+
+    int result = factorial(n);
+    printf("%d\n", result);
     return 0;
 }
 int sorry(int x){
     for (int i = 0; i < x; i++){
         printf("Sorry Babe!\n");
     }
+}
+int factorial(int n){
+    if(n <= 1)
+        return 1;
+    return n *  factorial(n-1);
 }
